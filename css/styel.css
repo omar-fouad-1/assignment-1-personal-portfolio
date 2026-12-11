@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    background-color:#CEDAF4;
+}
+.clear-fix{
+    clear: both;
+}
+.about , .myskills ,.experiance {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.about h2, .myskills h2 ,.experiance h2{
+color:#0A1C38;
+}
+.contaner{
+    width: 60%;
+    background-color:#CEDAF4;
+    border-radius: 10px;
+    margin: auto;
+    padding: 0;
+    margin-top: 0;
+}
+.header{
+    background-color: #18487B;
+    color: azure;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+    margin:auto;
+    margin-bottom: 10px;
+}
+
+.nav a ,.contact .contact-links a {
+    color:white;
+    background-color:#2A5685;
+    border: 1px solid white;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 6px;
+}
+.image-contaner{
+    float: left;
+    width: 10%;
+}
+.image-contaner img{
+    width: 100%;
+    border-radius: 50%;
+}
+
+.about a{
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #18487B;
+    padding: 10px;
+    border-radius: 5px;
+}
+.about-text{
+    float: left;
+    width: 80%;
+    margin-left: 15px;
+}
+.skill-card{
+    width: 22%;
+    float: left;
+    border-radius: 5px;
+    padding:0 10px;
+}
+.skill-card h3{
+    color: #0A1C38;
+}
+.skill-card .inner{
+    padding:3px 10px;
+  box-shadow:1px 1px  4px lightblue;
+}
+.img-job{
+    float: left;
+    width: 10%;
+    padding-top: 20px;
+}
+.img-job img{
+    width: 100%;
+    border-radius: 50%;
+}
+.iob-info{
+    float: left;
+    margin: 20px;
+    padding: 10px;  
+}
+.experiance .box{
+    /* width: 95%; */
+    margin: auto;
+}
+.experiance .job{
+    background-color:#CEDAF4;
+    margin:auto;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-left: 3px solid #18487B;
+    border-radius: 10px;
+}
+.span-color{
+    display: inline-block;
+    color: #0A1C38;
+    margin-bottom: 10px;
+}
+.contact {
+    background-color: #18487B;
+    border-radius: 10px;
+    padding: 20px;
+    /* width: 95%; */
+    margin: auto;
+    color: #F4F7FB;
+}
+.footer{
+    background-color: #0A1C38;
+    padding: 5px;
+    border-radius: 5px;
+    /* width: 95%; */
+    margin: auto;
+    margin-top: 10px;
+    color: #F4F7FB;
+    text-align: center;
+}
+.footer span{
+    color: #2A5685;
+}
